@@ -1,0 +1,72 @@
+/* ==========================================================================
+   GHELFI ODONTOLOGIA — Design Tokens
+   Paleta extraída da logo (rosé metalizado + creme + grafite quente)
+   ========================================================================== */
+
+:root{
+  /* ---- Cor: base extraída da logo (creme blush de fundo, cobre/rosé metálico) ---- */
+  --color-bg:            #FBF5F0;
+  --color-bg-soft:       #F6EBE3;
+  --color-bg-alt:        #F0DCCB;
+  --color-surface:       #FFFFFF;
+
+  --color-primary:       #A8663E;   /* cobre profundo — CTAs, links, ícones */
+  --color-primary-dark:  #8A5231;
+  --color-primary-light: #D9A374;   /* cobre claro — gradientes, hovers */
+  --color-primary-soft:  #F1DCC6;   /* tint suave — badges, fundos leves */
+
+  --color-dark:          #211A17;   /* grafite quente — headings, seções escuras */
+  --color-dark-alt:      #2E2420;
+  --color-dark-soft:     #4A3C35;
+
+  --color-text:          #3A2F2A;
+  --color-text-soft:     #6E5D53;
+  --color-text-on-dark:  #F3E9E0;
+  --color-text-on-dark-soft: #C8B6A9;
+
+  --color-white:         #FFFFFF;
+  --color-border:        #E7D6C6;
+  --color-border-dark:   rgba(243, 233, 224, 0.14);
+
+  --color-success:       #4B7A5A;
+
+  --gradient-copper: linear-gradient(135deg, #C98252 0%, #A8663E 45%, #8A5231 100%);
+  --gradient-hero:   radial-gradient(120% 120% at 80% 10%, #F6E4D6 0%, #FBF5F0 45%, #FBF5F0 100%);
+  --gradient-dark:   linear-gradient(160deg, #241D19 0%, #16110F 100%);
+
+  /* ---- Tipografia ---- */
+  --font-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-body: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+
+  --fs-hero: clamp(2.4rem, 4.6vw, 4.15rem);
+  --fs-h1: clamp(2.2rem, 4vw, 3.4rem);
+  --fs-h2: clamp(1.8rem, 3vw, 2.6rem);
+  --fs-h3: clamp(1.3rem, 2vw, 1.6rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.8rem;
+
+  /* ---- Espaçamento ---- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --space-2xl: 8rem;
+
+  --container-w: 1200px;
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 10px rgba(33, 26, 23, 0.06);
+  --shadow-md: 0 12px 32px rgba(33, 26, 23, 0.10);
+  --shadow-lg: 0 24px 60px rgba(33, 26, 23, 0.16);
+  --shadow-copper: 0 14px 30px rgba(168, 102, 62, 0.28);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.2s;
+  --dur-med: 0.5s;
+  --dur-slow: 0.9s;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Dra. Lara Ghelfi",
+    "cargo": "Cirurgiã-Dentista · CRO/SP 149.069",
+    "destaque": true,
+    "imagem": "assets/images/equipe/dra-lara-ghelfi.jpg"
+  },
+  {
+    "nome": "Diego",
+    "cargo": "Gerente",
+    "destaque": false,
+    "imagem": "assets/images/equipe/diego.jpg"
+  },
+  {
+    "nome": "Evillyn",
+    "cargo": "Recepcionista",
+    "destaque": false,
+    "imagem": "assets/images/equipe/evillyn.jpg"
+  },
+  {
+    "nome": "Emylly",
+    "cargo": "Auxiliar de Saúde Bucal",
+    "destaque": false,
+    "imagem": "assets/images/equipe/emylly.jpg"
+  },
+  {
+    "nome": "Keylla",
+    "cargo": "Comercial",
+    "destaque": false,
+    "imagem": "assets/images/equipe/keylla.jpg"
+  }
+]

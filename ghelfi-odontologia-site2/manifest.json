@@ -1,0 +1,16 @@
+{
+  "name": "Ghelfi Odontologia",
+  "short_name": "Ghelfi",
+  "description": "Odontologia Integrada e Estética em Taboão da Serra - SP.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF5F0",
+  "theme_color": "#A8663E",
+  "icons": [
+    {
+      "src": "assets/images/favicon/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

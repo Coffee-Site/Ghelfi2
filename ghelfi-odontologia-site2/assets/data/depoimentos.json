@@ -1,0 +1,25 @@
+{
+  "fonte": "Google",
+  "depoimentos": [
+    {
+      "nome": "Raimundo Ricardo",
+      "texto": "Excelente profissionais, desde a recepção com a Keylla e Evillyn, a Dra. Lara, supera todas as expectativas, fiz procedimentos sem sentir nenhuma dor e com resultados muitos satisfatórios, sem falar no preço, muito bom."
+    },
+    {
+      "nome": "Talita Pereira",
+      "texto": "Fui atendida ontem pela Dra. Sheila e gostei muito do atendimento. Ela é uma excelente profissional, muito educada, atenciosa e cuidadosa. Tirou todas às minhas dúvidas e me deixou mais tranquila durante a consulta."
+    },
+    {
+      "nome": "Claudio Sobral",
+      "texto": "Atendimento excelente! Profissionais muito qualificados, educados e preocupados com o bem-estar do paciente. A clínica é muito organizada e transmite muita confiança. Recomendo muito!"
+    },
+    {
+      "nome": "Gustavo Lourenço",
+      "texto": "Atendimento excelente! Profissionais muito atenciosos e cuidadosos. A clínica é super organizada e limpa. Recomendo muito!"
+    },
+    {
+      "nome": "Marly Marley",
+      "texto": "Gostaria aqui de deixar meu elogio à Dra. Sheila, que me fez mudar de opinião em relação à clínica quanto ao atendimento especial que ela me deu, saindo daqui muito satisfeita com o trabalho cuidadoso e o profissionalismo dela!"
+    }
+  ]
+}

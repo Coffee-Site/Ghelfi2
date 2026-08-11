@@ -1,0 +1,65 @@
+{
+  "categorias": [
+    {
+      "id": "reabilitacao-oral",
+      "nome": "Reabilitação Oral",
+      "icone": "tooth",
+      "itens": [
+        {
+          "nome": "Implantes dentários",
+          "descricao": "Reposição de dentes perdidos com implantes, devolvendo função e estética ao sorriso."
+        },
+        {
+          "nome": "Prótese sobre implante",
+          "descricao": "Próteses fixas ou removíveis ancoradas em implantes, para reabilitações parciais ou totais."
+        },
+        {
+          "nome": "Prótese protocolo fixa",
+          "descricao": "Solução fixa sobre múltiplos implantes para reabilitação completa da arcada."
+        },
+        {
+          "nome": "Próteses móveis",
+          "descricao": "Próteses removíveis para substituição de dentes ausentes com conforto no dia a dia."
+        },
+        {
+          "nome": "Reabilitação oral completa",
+          "descricao": "Planejamento integrado de todos os procedimentos necessários para restaurar a saúde e a função da boca."
+        }
+      ]
+    },
+    {
+      "id": "estetica",
+      "nome": "Estética do Sorriso",
+      "icone": "sparkle",
+      "itens": [
+        {
+          "nome": "Facetas em resina",
+          "descricao": "Lâminas de resina aplicadas sobre os dentes para corrigir forma, cor e alinhamento aparente."
+        },
+        {
+          "nome": "Facetas em porcelana",
+          "descricao": "Lâminas de porcelana de alta durabilidade e naturalidade para transformação do sorriso."
+        },
+        {
+          "nome": "Lentes de resina e estética do sorriso",
+          "descricao": "Procedimentos estéticos voltados à harmonização e naturalidade do sorriso."
+        }
+      ]
+    },
+    {
+      "id": "cuidados-gerais",
+      "nome": "Cuidados Gerais",
+      "icone": "shield",
+      "itens": [
+        {
+          "nome": "Clínico geral",
+          "descricao": "Prevenção, diagnóstico e tratamento das condições mais comuns dos dentes e gengivas."
+        },
+        {
+          "nome": "Ortodontia e cuidados gerais",
+          "descricao": "Acompanhamento ortodôntico e cuidados contínuos com a saúde bucal."
+        }
+      ]
+    }
+  ]
+}
