@@ -1,0 +1,44 @@
+{
+  "nome": "Ghelfi Odontologia",
+  "slogan": "Odontologia Integrada e Estética",
+  "descricaoCurta": "Especialistas em reabilitação oral e estética. Próteses móveis, próteses sobre implante, facetas em resina e porcelana e clínico geral.",
+  "descricaoLonga": "A Ghelfi Odontologia é uma clínica em Taboão da Serra focada em reabilitação oral, implantes dentários e estética do sorriso. Sob responsabilidade técnica da Dra. Lara Ghelfi, a clínica une próteses móveis, próteses sobre implante, facetas em resina e porcelana e atendimento clínico geral, com convênios aceitos.",
+  "responsavelTecnico": {
+    "nome": "Dra. Lara Ghelfi",
+    "registro": "CRO/SP 149.069"
+  },
+  "contato": {
+    "telefonePrincipal": "(11) 4701-2337",
+    "whatsapp": "5511983102046",
+    "whatsappDisplay": "(11) 98310-2046",
+    "email": ""
+  },
+  "endereco": {
+    "logradouro": "Rua José Pestana, 225",
+    "bairro": "Jardim Maria Rosa",
+    "cidade": "Taboão da Serra",
+    "estado": "SP",
+    "cep": "06763-200",
+    "enderecoCompleto": "Rua José Pestana, 225 - Jardim Maria Rosa, Taboão da Serra - SP, CEP 06763-200",
+    "googleMapsEmbed": "https://www.google.com/maps?q=Rua+Jos%C3%A9+Pestana,+225,+Jardim+Maria+Rosa,+Taboão+da+Serra,+SP,+06763-200&output=embed",
+    "googleMapsLink": "https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Pestana%2C+225%2C+Jardim+Maria+Rosa%2C+Taboão+da+Serra%2C+SP%2C+06763-200"
+  },
+  "horarioFuncionamento": [
+    { "dia": "Segunda-feira", "horario": "09:00 – 19:00" },
+    { "dia": "Terça-feira", "horario": "09:00 – 19:00" },
+    { "dia": "Quarta-feira", "horario": "09:00 – 19:00" },
+    { "dia": "Quinta-feira", "horario": "09:00 – 19:00" },
+    { "dia": "Sexta-feira", "horario": "09:00 – 19:00" },
+    { "dia": "Sábado", "horario": "Fechado" },
+    { "dia": "Domingo", "horario": "Fechado" }
+  ],
+  "redesSociais": {
+    "instagram": "https://www.instagram.com/ghelficlinictaboao/"
+  },
+  "convenios": true,
+  "selosConfianca": [
+    { "titulo": "Responsabilidade técnica", "descricao": "Responsável técnica com registro ativo no CRO/SP" },
+    { "titulo": "Convênios aceitos", "descricao": "Aceitamos convênios odontológicos" },
+    { "titulo": "Atendimento humanizado", "descricao": "Atendimento humanizado e personalizado, do primeiro contato ao resultado final" }
+  ]
+}

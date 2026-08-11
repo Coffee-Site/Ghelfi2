@@ -1,0 +1,42 @@
+[
+  {
+    "titulo": "Facetas",
+    "categoria": "Estética do Sorriso",
+    "imagem": "assets/images/antes-depois/facetas-01.jpg"
+  },
+  {
+    "titulo": "Facetas",
+    "categoria": "Estética do Sorriso",
+    "imagem": "assets/images/antes-depois/facetas-02.jpg"
+  },
+  {
+    "titulo": "Facetas",
+    "categoria": "Estética do Sorriso",
+    "imagem": "assets/images/antes-depois/facetas-03.jpg"
+  },
+  {
+    "titulo": "Implante",
+    "categoria": "Reabilitação Oral",
+    "imagem": "assets/images/antes-depois/implante-01.jpg"
+  },
+  {
+    "titulo": "Implante",
+    "categoria": "Reabilitação Oral",
+    "imagem": "assets/images/antes-depois/implante-02.jpg"
+  },
+  {
+    "titulo": "Implante",
+    "categoria": "Reabilitação Oral",
+    "imagem": "assets/images/antes-depois/implante-03.jpg"
+  },
+  {
+    "titulo": "Implante",
+    "categoria": "Reabilitação Oral",
+    "imagem": "assets/images/antes-depois/implante-04.jpg"
+  },
+  {
+    "titulo": "Implante",
+    "categoria": "Reabilitação Oral",
+    "imagem": "assets/images/antes-depois/implante-05.jpg"
+  }
+]
